@@ -1,7 +1,7 @@
 # 🎮 2048 Game
 
-Класична браузерна гра 2048, реалізована за допомогою HTML, CSS та JavaScript.
-Гравець переміщує плитки на полі 4×4, поєднуючи однакові значення, щоб досягти числа 2048.
+Classic 2048 browser game implemented using HTML, CSS, and JavaScript.
+Players move tiles on a 4×4 grid, combining tiles with the same value to reach 2048.
 
 ## 🔗 Live Preview
 
@@ -9,11 +9,11 @@
 
 ## 🛠️ Technologies Used
 
-- HTML5 — структура сторінки
+-HTML5 — page structure
 
-- CSS3 — стилізація та адаптивність
+-CSS3 — styling and responsiveness
 
-- JavaScript (ES6) — ігрова логіка та обробка подій
+-JavaScript (ES6) — game logic and event handling
 
 ## 🚀 Getting Started
 
@@ -37,12 +37,12 @@ Then open your browser and go to http://localhost:5173/ (or the port shown in yo
 
 ## ✨ Features 
 
-- Керування стрілками клавіатури
+- Arrow key controls
 
-- Об’єднання плиток з однаковими значеннями
+- Combine tiles with the same value
 
-- Підрахунок рахунку
+- Score tracking
 
-- Перевірка перемоги та поразки
+- Win and game-over detection
 
-- Кнопка перезапуску гри
+- Restart button
